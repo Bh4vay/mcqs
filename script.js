@@ -1,204 +1,254 @@
 const questions = [
   {
     question:
-      "With reference to the traditional principles of Indian painting, consider the following pairs:\n\n1. Rupabheda — Variety of forms and appearances\n2. Pramana — Proportion and measurement\n3. Sadrisyam — Use of brushes and colours\n4. Varnikabhanga — Resemblance to the subject\n\nWhich of the pairs given above are correctly matched?",
-    options: ["1 and 2 only", "1 and 3 only", "2 and 4 only", "1, 2, 3 and 4"],
+      "With reference to the life of the Buddha, consider the following pairs (Event – Place):\n\n1. Birth – Lumbini\n2. Enlightenment – Bodh Gaya\n3. First sermon – Sarnath\n4. Mahaparinirvana – Vaishali\n\nHow many of the pairs given above are correctly matched?",
+    options: ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"],
+    answer: 2,
+  },
+  {
+    question:
+      "In early Buddhist (aniconic) art, which of the following events–symbol pairs is NOT correctly matched?",
+    options: ["Enlightenment – Stupa", "Birth – Lotus", "Great Renunciation – Horse", "First sermon – Wheel"],
     answer: 0,
   },
   {
     question:
-      "Consider the following statements about prehistoric Indian paintings:\n\n1. Bhimbetka in Madhya Pradesh is associated with prehistoric rock art.\n2. Mesolithic paintings generally show a reduction in size and an increase in the use of red colour.\n3. Chalcolithic paintings include battle scenes, riders and complex geometrical shapes.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "Which one of the following Buddhist Councils is correctly matched with its place and patron?",
+    options: ["First – Vaishali – Kalasoka", "Second – Rajagriha – Ajatashatru", "Fourth – Pataliputra – Kanishka", "Third – Pataliputra – Ashoka"],
     answer: 3,
   },
   {
     question:
-      "Consider the following statements about Ajanta paintings:\n\n1. Ajanta comprises 29 caves arranged in a horseshoe-shaped formation.\n2. Important themes include Buddhist narratives and Jataka stories.\n3. The outlines of figures are characteristically painted in blue ochre.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "Consider the following statements about the Third Buddhist Council:\n\n1. It was presided over by Moggaliputta Tissa.\n2. The Kathavatthu (Abhidhamma) is associated with it.\n3. It decided to send missionaries to different regions.\n4. It was held under the patronage of Kanishka.\n\nWhich of the statements given above are correct?",
+    options: ["1, 2 and 3 only", "2, 3 and 4 only", "1 and 4 only", "1, 2, 3 and 4"],
     answer: 0,
   },
   {
     question:
-      "Consider the following statements about Ellora cave paintings:\n\n1. Paintings at Ellora are associated exclusively with Buddhism.\n2. The paintings are associated with Buddhist, Jain and Hindu traditions.\n3. The paintings were executed in two phases, including work done centuries after the caves were carved.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "The division of the Buddhist Sangha into Sthaviravadins and Mahasanghikas is traditionally linked to which Council?",
+    options: ["First Council", "Second Council", "Third Council", "Fourth Council"],
     answer: 1,
   },
   {
     question:
-      "Consider the following pairs related to Indian mural paintings:\n\n1. Bagh Caves — Stronger outlines, tightly modelled figures and a more secular character\n2. Sittanavasal — Jain themes and depictions of a lotus pool\n3. Ravan Chhaya — Rock shelters shaped like a half-opened umbrella and a royal procession\n\nWhich of the pairs given above are correctly matched?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 3,
-  },
-  {
-    question:
-      "Consider the following pairs related to Indian mural painting sites:\n\n1. Armamalai — Jain religious themes and depictions of the Ashtadikpalakas\n2. Lepakshi — Vijayanagara-period paintings associated with the Veerabhadra Temple\n3. Jogimara — Brahmi script and the nearby rock-cut theatre of Sitabenga\n4. Badami — Early surviving Hindu paintings, including a depiction of four-armed Brahma on a swan in Cave 3\n\nHow many of the above pairs are correctly matched?",
-    options: ["Only one", "Only two", "Only three", "All four"],
-    answer: 3,
-  },
-  {
-    question:
-      "Consider the following statements about early miniature painting schools in India:\n\n1. The Pala school was associated with Buddhism and centres such as Nalanda and Vikramashila.\n2. Pala paintings frequently used palm-leaf manuscripts and are associated with Vajrayana Buddhism.\n3. The Apabhramsha school was influenced by Jainism and associated with western Indian regions such as Gujarat and Rajasthan.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 3,
-  },
-  {
-    question:
-      "Consider the following statements about Mughal miniature painting:\n\n1. Akbar established an organised painting department and patronised artists such as Basawan and Daswanth.\n2. Jahangir's period is associated with naturalism, Ustad Mansoor and decorated margins.\n3. Shah Jahan's paintings were characterised by greater liveliness and less European influence than those of Jahangir.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 0,
-  },
-  {
-    question:
-      "Consider the following statements about Rajasthani schools of painting:\n\n1. The Mewar school is associated with Sahibdin and paintings of the Ramayana and Bhagavata Purana.\n2. The Kishangarh school is renowned for Bani Thani and devotional and romantic depictions of Radha and Krishna.\n3. Bundi and Kota are collectively known as the Shekhawati school.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 0,
-  },
-  {
-    question:
-      "Consider the following statements about the Pahari school of painting:\n\n1. Basohli is regarded as an early centre of Pahari painting, characterised by bold lines and glowing colours.\n2. The Guler school is associated with naturalistic portraits and soft, cool colours.\n3. Kangra painting developed directly out of the Basohli school, without any connection to Guler.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 0,
-  },
-  {
-    question:
-      "Consider the following statements about Tanjore and Mysore paintings:\n\n1. Tanjore paintings are known for brilliant colours and liberal use of gold, with Maratha patronage associated with Maharaja Serfoji II.\n2. Mysore paintings use gesso paste and often emphasise a principal figure.\n3. According to the supplied module, only Mysore paintings have a Geographical Indication (GI) tag.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 0,
-  },
-  {
-    question:
-      "Consider the following pairs related to Indian folk painting traditions:\n\n1. Madhubani — Mithila region of Bihar, geometric designs and symbolic motifs such as fish\n2. Pattachitra — Odisha, associated with the Jagannath and Vaishnava traditions\n3. Kalamkari — Andhra Pradesh, using cotton fabric, pointed bamboo tools and vegetable dyes\n\nWhich of the pairs given above are correctly matched?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 3,
-  },
-  {
-    question:
-      "Consider the following pairs related to Indian folk painting traditions:\n\n1. Warli — Geometric figures and white pigment made from a mixture of gum and rice powder\n2. Thangka — Buddhist painting traditionally executed on cotton canvas\n3. Manjusha — Snake painting associated with Bhagalpur and the Anga region of Bihar\n4. Phad — Scroll-type painting associated with Rajasthan\n\nHow many of the above pairs are correctly matched?",
-    options: ["Only one", "Only two", "Only three", "All four"],
-    answer: 3,
-  },
-  {
-    question:
-      "Consider the following statements about modern Indian painting schools:\n\n1. The Bengal School incorporated Swadeshi values and is associated with Abanindranath Tagore and Nandalal Bose.\n2. Company paintings rejected European influence entirely and used only traditional Indian techniques.\n3. Bazaar paintings incorporated European influence, including Roman and Greek elements.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+      "Which of the following is NOT a component of the Noble Eightfold Path?",
+    options: ["Right effort", "Right mindfulness", "Right faith", "Right speech"],
     answer: 2,
   },
   {
     question:
-      "Consider the following statements about modern Indian artists:\n\n1. Raja Ravi Varma blended Indian themes with Western techniques of colour and style.\n2. Amrita Sher-Gil is associated with Impressionism, Expressionism and related modern artistic trends.\n3. The Progressive Artists' Group included artists such as F.N. Souza, S.H. Raza and M.F. Husain.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 3,
-  },
-  {
-    question:
-      "Consider the following statements about miniature paintings:\n\n1. The term is derived from minium, meaning red-lead paint.\n2. Miniature paintings are characterised primarily by monumental scale and large wall surfaces.\n3. Miniature paintings are small and detailed.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 2,
-  },
-  {
-    question:
-      "With reference to the Natya Shastra and Abhinaya Darpan, consider the following statements:\n\n1. Lasya represents grace, emotion and the feminine aspects of dance.\n2. Tandava is primarily associated with the feminine aspects of dance and excludes rhythmic movement.\n3. Nritta refers to basic dance movements without expression, while Nritya conveys sentiment and emotion.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 2,
-  },
-  {
-    question:
-      "Consider the following pairs related to the nine rasas of Indian dance:\n\n1. Shringara — Love\n2. Roudra — Disgust\n3. Bhayanaka — Horror\n4. Adbhuta — Wonder\n\nWhich of the pairs given above are correctly matched?",
-    options: [
-      "1 and 2 only",
-      "1, 3 and 4 only",
-      "2 and 4 only",
-      "1, 2, 3 and 4",
-    ],
+      "With reference to Buddhist philosophy, consider the following statements:\n\n1. Anatta denies the existence of a permanent, unchanging self.\n2. Pratityasamutpada holds that phenomena arise depending on causes and conditions.\n3. Buddhism accepts the eternal Atman as the basis of rebirth.\n\nWhich of the statements given above are correct?",
+    options: ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
     answer: 1,
   },
   {
     question:
-      "Consider the following statements about Bharatanatyam:\n\n1. Jatiswaram is a Nritta component without expressive Abhinaya.\n2. Padam refers to short love lyrics performed at a faster tempo.\n3. Thillana is generally the concluding performance in the sequence described in the module.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 2,
-  },
-  {
-    question:
-      "Consider the following statements about Kuchipudi:\n\n1. Siddhendra Yogi is credited with formalising the Kuchipudi tradition in the 17th century.\n2. Tarangam involves drawing pictures on the floor with the toes.\n3. Kuchipudi combines Nritta, Nritya and Natya.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 2,
-  },
-  {
-    question:
-      "Consider the following statements about Kathakali and Mohiniattam:\n\n1. Kathakali evolved in relation to the dance-dramas Ramanattam and Krishnattam.\n2. Kathakali uses elaborate facial make-up, and its performance language is described as Manipravalam, combining Malayalam and Sanskrit.\n3. Mohiniattam is characterised by forceful, thumping footwork and the dominance of Tandava.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 0,
-  },
-  {
-    question:
-      "Consider the following statements about Odissi:\n\n1. Tribhanga is a three-bend body posture associated with Odissi.\n2. The Gita Govinda, composed by Jayadeva, is an important source of Odissi repertoire.\n3. Mangalacharan is the concluding item in which the dancer takes leave of the audience and stage.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 0,
-  },
-  {
-    question:
-      "Consider the following statements about Manipuri dance:\n\n1. The festival of Lai Haraoba is associated with the origins of Manipuri dance.\n2. Manipuri dance gained prominence with the spread of Vaishnavism in the 15th century.\n3. Manipuri dance places greater emphasis on sensuality than on devotion.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 0,
-  },
-  {
-    question:
-      "Consider the following pairs related to Kathak gharanas:\n\n1. Lucknow — Emphasis on expression and grace\n2. Jaipur — Fluency, speed and long rhythmic patterns\n3. Raigarh — Emphasis on percussion music\n4. Banaras — Greater use of floorwork and emphasis on symmetry\n\nHow many of the above pairs are correctly matched?",
-    options: ["Only one", "Only two", "Only three", "All four"],
-    answer: 3,
-  },
-  {
-    question:
-      "Consider the following statements about Sattriya dance:\n\n1. Sattriya was introduced by Shankaradeva in Assam in the 15th century.\n2. Sattras are Vaishnava monasteries.\n3. Borgeets are devotional songs associated with Shankaradeva.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 3,
-  },
-  {
-    question:
-      "Consider the following pairs related to classical dance forms of India:\n\n1. Bharatanatyam — Tamil Nadu\n2. Kathak — Uttar Pradesh\n3. Kuchipudi — Andhra Pradesh\n4. Sattriya — Manipur\n\nWhich of the pairs given above are correctly matched?",
-    options: ["1 and 2 only", "1, 2 and 3 only", "2, 3 and 4 only", "All four"],
+      "Consider the following statements about the Tipitaka:\n\n1. The Vinaya Pitaka deals with rules of monastic discipline.\n2. The Jataka tales form part of the Sutta Pitaka.\n3. The Kathavatthu belongs to the Vinaya Pitaka.\n\nWhich of the statements given above are correct?",
+    options: ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
     answer: 1,
   },
   {
     question:
-      "Consider the following pairs related to Chhau dance:\n\n1. Saraikella Chhau — Jharkhand; performed with masks\n2. Mayurbhanj Chhau — Odisha; performed without masks\n3. Purulia Chhau — West Bengal; performed without masks\n\nWhich of the pairs given above are correctly matched?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 0,
-  },
-  {
-    question:
-      "Consider the following statements about folk dances of western and northern India:\n\n1. Garba is associated with Gujarat and is performed during Navaratri.\n2. Kalbelia is associated with Rajasthan, and its movements and costumes resemble those of serpents.\n3. Giddha is traditionally the male counterpart of Bhangra.\n\nWhich of the statements given above are correct?",
-    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
-    answer: 0,
-  },
-  {
-    question:
-      "Consider the following pairs related to folk dances of central and eastern India:\n\n1. Jawara — Bundelkhand, Madhya Pradesh; balancing a basket of jawar on the head\n2. Matki — Malwa, Madhya Pradesh; balancing earthen pots on the head\n3. Gaur Maria — Bastar, Chhattisgarh; imitating the movements of a bison\n4. Paika — Odisha; a martial folk dance associated with battle and the spear\n\nHow many of the above pairs are correctly matched?",
-    options: ["Only one", "Only two", "Only three", "All four"],
+      "The Dhammapada, a collection of ethical verses, is part of which Nikaya of the Sutta Pitaka?",
+    options: ["Digha Nikaya", "Majjhima Nikaya", "Anguttara Nikaya", "Khuddaka Nikaya"],
     answer: 3,
   },
   {
     question:
-      "Consider the following pairs related to folk dances of Bihar, Jharkhand and Odisha:\n\n1. Biraha — Portrays the pain of women whose partners are away; the performers are traditionally male\n2. Alkap — Rural dance-drama associated with parts of Jharkhand and West Bengal\n3. Jat-Jatin — Odisha; a martial dance involving swords\n4. Danda-Jatra — Odisha; a combination of dance, drama and music\n\nWhich of the pairs given above are correctly matched?",
-    options: [
-      "1 and 2 only",
-      "1, 2 and 4 only",
-      "2, 3 and 4 only",
-      "1, 2, 3 and 4",
-    ],
+      "The Milindapanha is a dialogue between:",
+    options: ["Menander and Nagasena", "Ashoka and Upagupta", "Kanishka and Ashvaghosha", "Harsha and Hiuen Tsang"],
+    answer: 0,
+  },
+  {
+    question:
+      "Which one of the following texts is correctly matched with its author?",
+    options: ["Visuddhimagga – Nagarjuna", "Buddhacharita – Ashvaghosha", "Mahavamsa – Buddhaghosa", "Madhyamaka Karika – Vasubandhu"],
     answer: 1,
   },
   {
     question:
-      "Consider the following pairs related to folk dances of Northeast India:\n\n1. Bihu — Assam; performed in groups by men and women\n2. Thang-Ta — Manipur; a martial dance in which Thang means sword and Ta means spear\n3. Singhi Chham — Sikkim; a masked dance symbolising the snow lion\n4. Cheraw — Mizoram; performed using bamboo sticks\n5. Rangma — Nagaland; a war dance\n\nHow many of the above pairs are correctly matched?",
-    options: ["Only two", "Only three", "Only four", "All five"],
+      "Consider the following statements:\n\n1. The Bodhisattva ideal is central to Mahayana Buddhism.\n2. Early Hinayana/Theravada tradition was aniconic.\n3. The core Mahayana scriptures were composed in Pali.\n\nWhich of the statements given above are correct?",
+    options: ["1 only", "2 only", "1 and 2 only", "1, 2 and 3"],
+    answer: 2,
+  },
+  {
+    question:
+      "With reference to Vajrayana Buddhism, consider the following:\n\n1. It emerged around the 7th–8th centuries CE in eastern India.\n2. It uses mantras, mandalas and tantric practices.\n3. The Pala rulers patronised it.\n\nWhich of the statements given above are correct?",
+    options: ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
     answer: 3,
   },
   {
     question:
-      "Consider the following pairs related to southern Indian folk and traditional dance forms:\n\n1. Kummi — Tamil Nadu and Kerala; women dance in circular formations without accompanying music\n2. Mayilattam — Tamil Nadu and Kerala; performers dress like peacocks\n3. Butta Bommalu — Andhra Pradesh; dancers wear masks resembling toy-like figures\n4. Padayani — Kerala; a martial temple dance featuring large masks known as kolams\n5. Burrakatha — Andhra Pradesh; a single performer narrates stories from the Puranas\n\nHow many of the above pairs are correctly matched?",
-    options: ["Only two", "Only three", "Only four", "All five"],
+      "Which one of the following philosophical schools is correctly matched with its major thinker?",
+    options: ["Shunyavada (Madhyamika) – Nagarjuna", "Vijnanavada (Yogachara) – Nagarjuna", "Sarvastivada – Asanga", "Buddhist logic – Buddhaghosa"],
+    answer: 0,
+  },
+  {
+    question:
+      "Major Rock Edict XIII of Ashoka is primarily concerned with:",
+    options: ["Ashoka’s visit to Lumbini", "The Kalinga war and his remorse; Dhamma Vijaya", "The Third Buddhist Council", "Schism in the Sangha"],
+    answer: 1,
+  },
+  {
+    question:
+      "Which of the following Ashokan inscriptions explicitly mentions the Buddha, Dhamma and Sangha?",
+    options: ["Major Rock Edict XII", "Rummindei Pillar Inscription", "Bhabru (Bairat) Minor Rock Edict", "Kandahar Bilingual Edict"],
+    answer: 2,
+  },
+  {
+    question:
+      "Consider the following statements regarding Ashoka’s Dhamma:\n\n1. It was a sectarian Buddhist code meant only for Buddhists.\n2. Dhamma Mahamattas were appointed to promote it.\n3. Dhamma yatras replaced royal pleasure tours and hunting.\n\nWhich of the statements given above are correct?",
+    options: ["1 only", "1 and 2 only", "1 and 3 only", "2 and 3 only"],
+    answer: 3,
+  },
+  {
+    question:
+      "The Rummindei (Lumbini) Pillar inscription records Ashoka’s visit to:",
+    options: ["Lumbini, the birthplace of the Buddha", "Bodh Gaya, the place of Enlightenment", "Sarnath, the place of the First Sermon", "Kushinagar, the place of Mahaparinirvana"],
+    answer: 0,
+  },
+  {
+    question:
+      "Mahendra and Sanghamitra, the children of Ashoka, were sent to propagate Buddhism in:",
+    options: ["Myanmar", "Nepal", "Sri Lanka", "Central Asia"],
+    answer: 2,
+  },
+  {
+    question:
+      "Which of the following are associated with Kanishka?\n\n1. The Fourth Buddhist Council\n2. Compilation of the Mahavibhasa\n3. The Kalinga war\n4. Ashvaghosha (court association)\n\nSelect the correct answer using the code given below:",
+    options: ["1, 2 and 3 only", "1, 2 and 4 only", "2, 3 and 4 only", "1, 3 and 4 only"],
+    answer: 1,
+  },
+  {
+    question:
+      "Which one of the following pairs of Chinese pilgrim and contemporary ruler is correct?",
+    options: ["Fa-hien – Harsha", "Hiuen Tsang – Chandragupta II", "I-tsing – Ashoka", "Hiuen Tsang – Harsha"],
+    answer: 3,
+  },
+  {
+    question:
+      "Consider the following about Nalanda Mahavihara:\n\n1. It was founded by Kumaragupta I (Gupta).\n2. It was inscribed as a UNESCO World Heritage Site in 2016.\n3. Hiuen Tsang studied there.\n\nWhich of the statements given above are correct?",
+    options: ["1, 2 and 3", "1 and 2 only", "2 and 3 only", "1 and 3 only"],
+    answer: 0,
+  },
+  {
+    question:
+      "Which of the following is correctly matched?",
+    options: ["Vikramashila – Gopala", "Odantapuri – Dharmapala", "Vikramashila – Dharmapala", "Nalanda – Harsha"],
+    answer: 2,
+  },
+  {
+    question:
+      "In a stupa, the ‘harmika’ is:",
+    options: ["The circular base", "The square railing on top of the dome", "The gateway", "The circumambulatory path"],
+    answer: 1,
+  },
+  {
+    question:
+      "Consider the following statements regarding Sanchi:\n\n1. It was inscribed as a UNESCO World Heritage Site in 1989.\n2. The Great Stupa was originally built in Ashoka’s time.\n3. The four toranas are generally dated to the Satavahana period.\n\nWhich of the statements given above are correct?",
+    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+    answer: 3,
+  },
+  {
+    question:
+      "The Bharhut stupa, famed for Jataka reliefs on its railings, belongs to which period and region?",
+    options: ["Shunga period, Madhya Pradesh", "Satavahana period, Andhra Pradesh", "Kushan period, Gandhara", "Mauryan period, Bihar"],
+    answer: 0,
+  },
+  {
+    question:
+      "Sculptures of the Amaravati school are typically made of:",
+    options: ["Spotted red sandstone", "Grey schist", "White marble", "Chunar sandstone"],
+    answer: 2,
+  },
+  {
+    question:
+      "Consider the following pairs (School – Material/Feature):\n\n1. Gandhara – grey schist with Hellenistic influence\n2. Mathura – spotted red sandstone\n3. Amaravati – red sandstone\n4. Sarnath (Gupta) – Chunar sandstone\n\nHow many of the pairs given above are correctly matched?",
+    options: ["Only two pairs", "Only three pairs", "All four pairs", "Only one pair"],
+    answer: 1,
+  },
+  {
+    question:
+      "Which of the following mudra–meaning pairs is correct?",
+    options: ["Bhumisparsha – Enlightenment", "Dhyana – First sermon", "Abhaya – Charity", "Varada – Fearlessness"],
+    answer: 0,
+  },
+  {
+    question:
+      "Consider the following about the Ajanta caves:\n\n1. They are located in the Waghora gorge in Maharashtra.\n2. They have both Hinayana and Mahayana phases.\n3. They include Jain and Hindu caves.\n\nWhich of the statements given above are correct?",
+    options: ["1 only", "2 only", "1 and 3 only", "1 and 2 only"],
+    answer: 3,
+  },
+  {
+    question:
+      "The Barabar caves in Bihar were:",
+    options: ["Built for Buddhist monks by Kanishka", "Built for Jain monks by Kharavela", "Donated to the Ajivikas by Ashoka and Dasharatha", "Built as Hindu temples by the Guptas"],
+    answer: 2,
+  },
+  {
+    question:
+      "The largest and best-preserved rock-cut chaitya hall in India is at:",
+    options: ["Bhaja", "Karle", "Bedsa", "Kanheri"],
+    answer: 1,
+  },
+  {
+    question:
+      "Which statement correctly describes the Ellora caves?",
+    options: ["Caves 1–12 Buddhist, 13–29 Hindu, 30–34 Jain", "Caves 1–12 Hindu, 13–29 Buddhist, 30–34 Jain", "All 34 caves are Buddhist", "Caves 1–12 Jain, 13–29 Hindu, 30–34 Buddhist"],
+    answer: 0,
+  },
+  {
+    question:
+      "The Lion Capital of Ashoka at Sarnath, adopted as the National Emblem of India, is:",
+    options: ["A Kushan work in schist", "A Gupta work in Chunar sandstone", "A Mauryan work found at Vaishali", "A Mauryan work in polished sandstone found at Sarnath"],
+    answer: 3,
+  },
+  {
+    question:
+      "Which one of the following is NOT a UNESCO World Heritage Site in India?",
+    options: ["Sanchi Stupas", "Nalanda Mahavihara", "Sarnath", "Mahabodhi Temple Complex, Bodh Gaya"],
+    answer: 2,
+  },
+  {
+    question:
+      "Which one of the following is NOT among the ‘eight great places’ (ashtamahasthana) of Buddhism?",
+    options: ["Shravasti", "Mathura", "Rajgir", "Sankasya"],
+    answer: 1,
+  },
+  {
+    question:
+      "Dr B. R. Ambedkar embraced Buddhism on 14 October 1956 at:",
+    options: ["Nagpur", "Sarnath", "Mumbai", "Bodh Gaya"],
+    answer: 0,
+  },
+  {
+    question:
+      "Consider the following statements:\n\n1. Buddhists were notified as a national minority in 1993.\n2. Explanation II to Article 25 includes Buddhists in the reference to Hindus for Article 25(2)(b).\n3. Jains were notified as a national minority in 2014.\n\nWhich of the statements given above are correct?",
+    options: ["1 only", "2 only", "1 and 2 only", "1, 2 and 3"],
+    answer: 3,
+  },
+  {
+    question:
+      "Which of the following languages were granted classical language status in October 2024?\n\n1. Pali\n2. Prakrit\n3. Marathi\n4. Hindi\n\nSelect the correct answer using the code given below:",
+    options: ["1 and 4 only", "2, 3 and 4 only", "1, 2 and 3 only", "1, 2, 3 and 4"],
+    answer: 2,
+  },
+  {
+    question:
+      "With reference to Tibetan Buddhism, consider the following:\n\n1. The Gelug school was founded by Tsongkhapa.\n2. Padmasambhava played a key role in establishing Buddhism in Tibet.\n3. The Dalai Lama heads the Nyingma school.\n\nWhich of the statements given above are correct?",
+    options: ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+    answer: 1,
+  },
+  {
+    question:
+      "In Buddhist monastic practice, ‘Pavarana’ refers to:",
+    options: ["The ceremony at the end of the rainy-season retreat where monks invite criticism", "The fortnightly recitation of the disciplinary code", "Higher ordination", "The annual robe-offering festival"],
+    answer: 0,
+  },
+  {
+    question:
+      "Which of the following is true of both Buddhism and Jainism?\n\n1. Both rejected the authority of the Vedas.\n2. Both founders (Buddha, Mahavira) were Kshatriyas.\n3. Both believed in a permanent soul (jiva/atman).\n\nWhich of the statements given above are correct?",
+    options: ["1 only", "2 only", "1 and 3 only", "1 and 2 only"],
     answer: 3,
   },
 ];
