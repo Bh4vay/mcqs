@@ -1,257 +1,429 @@
+
 const questions = [
+  // A. Prehistory and Indus Valley Civilization
+
   {
     question:
-      "With reference to the life of the Buddha, consider the following pairs (Event – Place):\n\n1. Birth – Lumbini\n2. Enlightenment – Bodh Gaya\n3. First sermon – Sarnath\n4. Mahaparinirvana – Vaishali\n\nHow many of the pairs given above are correctly matched?",
-    options: ["Only one pair", "Only two pairs", "Only three pairs", "All four pairs"],
+      "Which of the following was NOT known to the Harappans?",
+    options: ["Cotton", "Bronze", "Iron", "Copper"],
     answer: 2,
   },
   {
     question:
-      "In early Buddhist (aniconic) art, which of the following events–symbol pairs is NOT correctly matched?",
-    options: ["Enlightenment – Stupa", "Birth – Lotus", "Great Renunciation – Horse", "First sermon – Wheel"],
-    answer: 0,
-  },
-  {
-    question:
-      "Which one of the following Buddhist Councils is correctly matched with its place and patron?",
-    options: ["First – Vaishali – Kalasoka", "Second – Rajagriha – Ajatashatru", "Fourth – Pataliputra – Kanishka", "Third – Pataliputra – Ashoka"],
-    answer: 3,
-  },
-  {
-    question:
-      "Consider the following statements about the Third Buddhist Council:\n\n1. It was presided over by Moggaliputta Tissa.\n2. The Kathavatthu (Abhidhamma) is associated with it.\n3. It decided to send missionaries to different regions.\n4. It was held under the patronage of Kanishka.\n\nWhich of the statements given above are correct?",
-    options: ["1, 2 and 3 only", "2, 3 and 4 only", "1 and 4 only", "1, 2, 3 and 4"],
-    answer: 0,
-  },
-  {
-    question:
-      "The division of the Buddhist Sangha into Sthaviravadins and Mahasanghikas is traditionally linked to which Council?",
-    options: ["First Council", "Second Council", "Third Council", "Fourth Council"],
-    answer: 1,
-  },
-  {
-    question:
-      "Which of the following is NOT a component of the Noble Eightfold Path?",
-    options: ["Right effort", "Right mindfulness", "Right faith", "Right speech"],
-    answer: 2,
-  },
-  {
-    question:
-      "With reference to Buddhist philosophy, consider the following statements:\n\n1. Anatta denies the existence of a permanent, unchanging self.\n2. Pratityasamutpada holds that phenomena arise depending on causes and conditions.\n3. Buddhism accepts the eternal Atman as the basis of rebirth.\n\nWhich of the statements given above are correct?",
-    options: ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
-    answer: 1,
-  },
-  {
-    question:
-      "Consider the following statements about the Tipitaka:\n\n1. The Vinaya Pitaka deals with rules of monastic discipline.\n2. The Jataka tales form part of the Sutta Pitaka.\n3. The Kathavatthu belongs to the Vinaya Pitaka.\n\nWhich of the statements given above are correct?",
-    options: ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
-    answer: 1,
-  },
-  {
-    question:
-      "The Dhammapada, a collection of ethical verses, is part of which Nikaya of the Sutta Pitaka?",
-    options: ["Digha Nikaya", "Majjhima Nikaya", "Anguttara Nikaya", "Khuddaka Nikaya"],
-    answer: 3,
-  },
-  {
-    question:
-      "The Milindapanha is a dialogue between:",
-    options: ["Menander and Nagasena", "Ashoka and Upagupta", "Kanishka and Ashvaghosha", "Harsha and Hiuen Tsang"],
-    answer: 0,
-  },
-  {
-    question:
-      "Which one of the following texts is correctly matched with its author?",
-    options: ["Visuddhimagga – Nagarjuna", "Buddhacharita – Ashvaghosha", "Mahavamsa – Buddhaghosa", "Madhyamaka Karika – Vasubandhu"],
-    answer: 1,
-  },
-  {
-    question:
-      "Consider the following statements:\n\n1. The Bodhisattva ideal is central to Mahayana Buddhism.\n2. Early Hinayana/Theravada tradition was aniconic.\n3. The core Mahayana scriptures were composed in Pali.\n\nWhich of the statements given above are correct?",
-    options: ["1 only", "2 only", "1 and 2 only", "1, 2 and 3"],
-    answer: 2,
-  },
-  {
-    question:
-      "With reference to Vajrayana Buddhism, consider the following:\n\n1. It emerged around the 7th–8th centuries CE in eastern India.\n2. It uses mantras, mandalas and tantric practices.\n3. The Pala rulers patronised it.\n\nWhich of the statements given above are correct?",
-    options: ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
-    answer: 3,
-  },
-  {
-    question:
-      "Which one of the following philosophical schools is correctly matched with its major thinker?",
-    options: ["Shunyavada (Madhyamika) – Nagarjuna", "Vijnanavada (Yogachara) – Nagarjuna", "Sarvastivada – Asanga", "Buddhist logic – Buddhaghosa"],
-    answer: 0,
-  },
-  {
-    question:
-      "Major Rock Edict XIII of Ashoka is primarily concerned with:",
-    options: ["Ashoka’s visit to Lumbini", "The Kalinga war and his remorse; Dhamma Vijaya", "The Third Buddhist Council", "Schism in the Sangha"],
-    answer: 1,
-  },
-  {
-    question:
-      "Which of the following Ashokan inscriptions explicitly mentions the Buddha, Dhamma and Sangha?",
-    options: ["Major Rock Edict XII", "Rummindei Pillar Inscription", "Bhabru (Bairat) Minor Rock Edict", "Kandahar Bilingual Edict"],
-    answer: 2,
-  },
-  {
-    question:
-      "Consider the following statements regarding Ashoka’s Dhamma:\n\n1. It was a sectarian Buddhist code meant only for Buddhists.\n2. Dhamma Mahamattas were appointed to promote it.\n3. Dhamma yatras replaced royal pleasure tours and hunting.\n\nWhich of the statements given above are correct?",
-    options: ["1 only", "1 and 2 only", "1 and 3 only", "2 and 3 only"],
-    answer: 3,
-  },
-  {
-    question:
-      "The Rummindei (Lumbini) Pillar inscription records Ashoka’s visit to:",
-    options: ["Lumbini, the birthplace of the Buddha", "Bodh Gaya, the place of Enlightenment", "Sarnath, the place of the First Sermon", "Kushinagar, the place of Mahaparinirvana"],
-    answer: 0,
-  },
-  {
-    question:
-      "Mahendra and Sanghamitra, the children of Ashoka, were sent to propagate Buddhism in:",
-    options: ["Myanmar", "Nepal", "Sri Lanka", "Central Asia"],
-    answer: 2,
-  },
-  {
-    question:
-      "Which of the following are associated with Kanishka?\n\n1. The Fourth Buddhist Council\n2. Compilation of the Mahavibhasa\n3. The Kalinga war\n4. Ashvaghosha (court association)\n\nSelect the correct answer using the code given below:",
-    options: ["1, 2 and 3 only", "1, 2 and 4 only", "2, 3 and 4 only", "1, 3 and 4 only"],
-    answer: 1,
-  },
-  {
-    question:
-      "Which one of the following pairs of Chinese pilgrim and contemporary ruler is correct?",
-    options: ["Fa-hien – Harsha", "Hiuen Tsang – Chandragupta II", "I-tsing – Ashoka", "Hiuen Tsang – Harsha"],
-    answer: 3,
-  },
-  {
-    question:
-      "Consider the following about Nalanda Mahavihara:\n\n1. It was founded by Kumaragupta I (Gupta).\n2. It was inscribed as a UNESCO World Heritage Site in 2016.\n3. Hiuen Tsang studied there.\n\nWhich of the statements given above are correct?",
-    options: ["1, 2 and 3", "1 and 2 only", "2 and 3 only", "1 and 3 only"],
-    answer: 0,
-  },
-  {
-    question:
-      "Which of the following is correctly matched?",
-    options: ["Vikramashila – Gopala", "Odantapuri – Dharmapala", "Vikramashila – Dharmapala", "Nalanda – Harsha"],
-    answer: 2,
-  },
-  {
-    question:
-      "In a stupa, the ‘harmika’ is:",
-    options: ["The circular base", "The square railing on top of the dome", "The gateway", "The circumambulatory path"],
-    answer: 1,
-  },
-  {
-    question:
-      "Consider the following statements regarding Sanchi:\n\n1. It was inscribed as a UNESCO World Heritage Site in 1989.\n2. The Great Stupa was originally built in Ashoka’s time.\n3. The four toranas are generally dated to the Satavahana period.\n\nWhich of the statements given above are correct?",
+      "Consider the following statements:\n\n1. The Harappan script is still undeciphered.\n2. Most Harappan seals were made of steatite.\n3. Harappan weights followed a 16-based ratio.\n\nWhich of the statements given above are correct?",
     options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
     answer: 3,
   },
   {
     question:
-      "The Bharhut stupa, famed for Jataka reliefs on its railings, belongs to which period and region?",
-    options: ["Shunga period, Madhya Pradesh", "Satavahana period, Andhra Pradesh", "Kushan period, Gandhara", "Mauryan period, Bihar"],
-    answer: 0,
-  },
-  {
-    question:
-      "Sculptures of the Amaravati school are typically made of:",
-    options: ["Spotted red sandstone", "Grey schist", "White marble", "Chunar sandstone"],
-    answer: 2,
-  },
-  {
-    question:
-      "Consider the following pairs (School – Material/Feature):\n\n1. Gandhara – grey schist with Hellenistic influence\n2. Mathura – spotted red sandstone\n3. Amaravati – red sandstone\n4. Sarnath (Gupta) – Chunar sandstone\n\nHow many of the pairs given above are correctly matched?",
-    options: ["Only two pairs", "Only three pairs", "All four pairs", "Only one pair"],
+      "Rakhigarhi, the largest Harappan site in India, is located in:",
+    options: ["Punjab", "Haryana", "Gujarat", "Rajasthan"],
     answer: 1,
   },
   {
     question:
-      "Which of the following mudra–meaning pairs is correct?",
-    options: ["Bhumisparsha – Enlightenment", "Dhyana – First sermon", "Abhaya – Charity", "Varada – Fearlessness"],
-    answer: 0,
-  },
-  {
-    question:
-      "Consider the following about the Ajanta caves:\n\n1. They are located in the Waghora gorge in Maharashtra.\n2. They have both Hinayana and Mahayana phases.\n3. They include Jain and Hindu caves.\n\nWhich of the statements given above are correct?",
-    options: ["1 only", "2 only", "1 and 3 only", "1 and 2 only"],
-    answer: 3,
-  },
-  {
-    question:
-      "The Barabar caves in Bihar were:",
-    options: ["Built for Buddhist monks by Kanishka", "Built for Jain monks by Kharavela", "Donated to the Ajivikas by Ashoka and Dasharatha", "Built as Hindu temples by the Guptas"],
-    answer: 2,
-  },
-  {
-    question:
-      "The largest and best-preserved rock-cut chaitya hall in India is at:",
-    options: ["Bhaja", "Karle", "Bedsa", "Kanheri"],
+      "Shortughai, a Harappan trading outpost, was linked with the trade in:",
+    options: ["Tin", "Lapis lazuli", "Gold", "Cotton"],
     answer: 1,
   },
   {
     question:
-      "Which statement correctly describes the Ellora caves?",
-    options: ["Caves 1–12 Buddhist, 13–29 Hindu, 30–34 Jain", "Caves 1–12 Hindu, 13–29 Buddhist, 30–34 Jain", "All 34 caves are Buddhist", "Caves 1–12 Jain, 13–29 Hindu, 30–34 Buddhist"],
-    answer: 0,
-  },
-  {
-    question:
-      "The Lion Capital of Ashoka at Sarnath, adopted as the National Emblem of India, is:",
-    options: ["A Kushan work in schist", "A Gupta work in Chunar sandstone", "A Mauryan work found at Vaishali", "A Mauryan work in polished sandstone found at Sarnath"],
-    answer: 3,
-  },
-  {
-    question:
-      "Which one of the following is NOT a UNESCO World Heritage Site in India?",
-    options: ["Sanchi Stupas", "Nalanda Mahavihara", "Sarnath", "Mahabodhi Temple Complex, Bodh Gaya"],
+      "In Mesopotamian records, the Indus region was called:",
+    options: ["Dilmun", "Magan", "Meluhha", "Sumer"],
     answer: 2,
   },
   {
     question:
-      "Which one of the following is NOT among the ‘eight great places’ (ashtamahasthana) of Buddhism?",
-    options: ["Shravasti", "Mathura", "Rajgir", "Sankasya"],
+      "Which Harappan site has a large 'signboard' with big Harappan letters and a sophisticated water-harvesting system?",
+    options: ["Lothal", "Dholavira", "Banawali", "Kalibangan"],
     answer: 1,
   },
   {
     question:
-      "Dr B. R. Ambedkar embraced Buddhism on 14 October 1956 at:",
-    options: ["Nagpur", "Sarnath", "Mumbai", "Bodh Gaya"],
-    answer: 0,
+      "The Ahar-Banas culture (Chalcolithic) of Rajasthan was known for:",
+    options: ["Iron smelting", "Copper working", "Rice cultivation", "Horse rearing"],
+    answer: 1,
   },
   {
     question:
-      "Consider the following statements:\n\n1. Buddhists were notified as a national minority in 1993.\n2. Explanation II to Article 25 includes Buddhists in the reference to Hindus for Article 25(2)(b).\n3. Jains were notified as a national minority in 2014.\n\nWhich of the statements given above are correct?",
-    options: ["1 only", "2 only", "1 and 2 only", "1, 2 and 3"],
-    answer: 3,
+      "The Bhimbetka rock shelters, a UNESCO World Heritage Site, lie in:",
+    options: ["Odisha", "Karnataka", "Madhya Pradesh", "Andhra Pradesh"],
+    answer: 2,
+  },
+
+  // B. Vedic Period
+
+  {
+    question:
+      "Sabha and Samiti are called the 'daughters of Prajapati' in which text?",
+    options: ["Rig Veda", "Atharva Veda", "Yajur Veda", "Sama Veda"],
+    answer: 1,
   },
   {
     question:
-      "Which of the following languages were granted classical language status in October 2024?\n\n1. Pali\n2. Prakrit\n3. Marathi\n4. Hindi\n\nSelect the correct answer using the code given below:",
-    options: ["1 and 4 only", "2, 3 and 4 only", "1, 2 and 3 only", "1, 2, 3 and 4"],
+      "Which Vedic sacrifice was associated with a chariot race to assert the king's supremacy?",
+    options: ["Rajasuya", "Ashvamedha", "Vajapeya", "Agnishtoma"],
     answer: 2,
   },
   {
     question:
-      "With reference to Tibetan Buddhism, consider the following:\n\n1. The Gelug school was founded by Tsongkhapa.\n2. Padmasambhava played a key role in establishing Buddhism in Tibet.\n3. The Dalai Lama heads the Nyingma school.\n\nWhich of the statements given above are correct?",
-    options: ["1 only", "1 and 2 only", "2 and 3 only", "1, 2 and 3"],
+      "Which pair of Rig Vedic river and modern name is INCORRECT?",
+    options: ["Askini – Chenab", "Vitasta – Jhelum", "Parushni – Ravi", "Shutudri – Beas"],
+    answer: 3,
+  },
+  {
+    question:
+      "The largest number of Rig Vedic hymns is dedicated to:",
+    options: ["Agni", "Indra", "Varuna", "Soma"],
     answer: 1,
   },
   {
     question:
-      "In Buddhist monastic practice, ‘Pavarana’ refers to:",
-    options: ["The ceremony at the end of the rainy-season retreat where monks invite criticism", "The fortnightly recitation of the disciplinary code", "Higher ordination", "The annual robe-offering festival"],
+      "Indian classical music has its origins in the chants of which Veda?",
+    options: ["Rig Veda", "Sama Veda", "Yajur Veda", "Atharva Veda"],
+    answer: 1,
+  },
+  {
+    question:
+      "Iron (Shyama/Krishna Ayas) is first mentioned in India's literary sources of the:",
+    options: ["Early Vedic period", "Later Vedic period", "Mauryan period", "Gupta period"],
+    answer: 1,
+  },
+  {
+    question:
+      "Which Vedanga deals with phonetics and pronunciation?",
+    options: ["Kalpa", "Nirukta", "Shiksha", "Chhanda"],
+    answer: 2,
+  },
+
+  // C. Mahajanapadas, Jainism and Buddhism
+
+  {
+    question:
+      "Identify the correct chronological order of Magadhan dynasties:",
+    options: [
+      "Haryanka – Shishunaga – Nanda – Maurya",
+      "Shishunaga – Haryanka – Nanda – Maurya",
+      "Haryanka – Nanda – Shishunaga – Maurya",
+      "Nanda – Haryanka – Shishunaga – Maurya",
+    ],
     answer: 0,
   },
   {
     question:
-      "Which of the following is true of both Buddhism and Jainism?\n\n1. Both rejected the authority of the Vedas.\n2. Both founders (Buddha, Mahavira) were Kshatriyas.\n3. Both believed in a permanent soul (jiva/atman).\n\nWhich of the statements given above are correct?",
-    options: ["1 only", "2 only", "1 and 3 only", "1 and 2 only"],
+      "Which Mahajanapada–capital pair is INCORRECT?",
+    options: [
+      "Gandhara – Takshashila",
+      "Vajji – Vaishali",
+      "Chedi – Mathura",
+      "Kuru – Indraprastha",
+    ],
+    answer: 2,
+  },
+  {
+    question:
+      "The First Buddhist Council at Rajagriha was held under the patronage of:",
+    options: ["Bimbisara", "Ajatashatru", "Ashoka", "Kanishka"],
+    answer: 1,
+  },
+  {
+    question:
+      "The Second Jain Council at Vallabhi (c. 512 CE) was presided over by:",
+    options: [
+      "Sthulabhadra",
+      "Bhadrabahu",
+      "Devardhi Kshamashramana",
+      "Parshvanatha",
+    ],
+    answer: 2,
+  },
+  {
+    question:
+      "Shunyavada (Madhyamika school) of Mahayana Buddhism was propounded by:",
+    options: ["Asanga", "Vasubandhu", "Nagarjuna", "Ashvaghosha"],
+    answer: 2,
+  },
+  {
+    question:
+      "Mahavira attained Kaivalya (omniscience) at:",
+    options: [
+      "Pavapuri",
+      "Jrimbhikagrama on the Rijupalika river",
+      "Vaishali",
+      "Rajagriha",
+    ],
+    answer: 1,
+  },
+  {
+    question:
+      "The Ajivika sect was founded by:",
+    options: [
+      "Makkhali Gosala",
+      "Ajita Kesakambalin",
+      "Pakudha Kaccayana",
+      "Sanjaya Belatthiputta",
+    ],
+    answer: 0,
+  },
+  {
+    question:
+      "'Samyak Jnana' (Right Knowledge) is a part of:",
+    options: [
+      "Buddhist Eightfold Path",
+      "Jain Triratna",
+      "Four Noble Truths",
+      "Panchasila",
+    ],
+    answer: 1,
+  },
+
+  // D. Mauryan Empire
+
+  {
+    question:
+      "Who identified Sandrocottus of the Greek accounts with Chandragupta Maurya?",
+    options: [
+      "James Prinsep",
+      "William Jones",
+      "V.A. Smith",
+      "Alexander Cunningham",
+    ],
+    answer: 1,
+  },
+  {
+    question:
+      "In the Arthashastra, the chief officer in charge of revenue collection was:",
+    options: ["Sannidhata", "Samaharta", "Dandapala", "Pradeshtri"],
+    answer: 1,
+  },
+  {
+    question:
+      "Which minor rock edict names the king as 'Ashoka' directly?",
+    options: ["Maski", "Girnar", "Dhauli", "Kalsi"],
+    answer: 0,
+  },
+  {
+    question:
+      "Ashoka's Shahbazgarhi and Mansehra edicts are written in:",
+    options: ["Brahmi", "Kharosthi", "Greek", "Aramaic"],
+    answer: 1,
+  },
+  {
+    question:
+      "The last Mauryan king, Brihadratha, was assassinated by:",
+    options: ["Kanva", "Pushyamitra Shunga", "Agnimitra", "Vasudeva"],
+    answer: 1,
+  },
+  {
+    question:
+      "The Barabar and Nagarjuni caves, the earliest Mauryan rock-cut caves, are located in:",
+    options: ["Odisha", "Bihar", "Maharashtra", "Gujarat"],
+    answer: 1,
+  },
+  {
+    question:
+      "The Sohgaura copper plate and Mahasthan inscription deal with:",
+    options: [
+      "Land grants",
+      "Famine relief measures",
+      "Trade guilds",
+      "Religious tolerance",
+    ],
+    answer: 1,
+  },
+  {
+    question:
+      "Which Major Rock Edict appeals for tolerance among all sects?",
+    options: ["Edict V", "Edict XII", "Edict XIII", "Edict I"],
+    answer: 1,
+  },
+
+  // E. Post-Mauryan Period and Sangam Age
+
+  {
+    question:
+      "Consider the following statements:\n\n1. Gandhara school used Greco-Roman techniques.\n2. Mathura school was an indigenous development.\n3. Amaravati school flourished in the Krishna-Godavari region.\n\nWhich of the statements given above are correct?",
+    options: [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3",
+    ],
     answer: 3,
+  },
+  {
+    question:
+      "The Buddhacharita was composed by:",
+    options: ["Nagarjuna", "Ashvaghosha", "Vasumitra", "Charaka"],
+    answer: 1,
+  },
+  {
+    question:
+      "The Nasik Prashasti was issued by whom, in praise of Gautamiputra Satakarni?",
+    options: [
+      "His wife",
+      "His mother Gautami Balashri",
+      "His minister",
+      "Rudradaman",
+    ],
+    answer: 1,
+  },
+  {
+    question:
+      "The Milindapanho records a dialogue between Menander and:",
+    options: ["Nagarjuna", "Nagasena", "Ashvaghosha", "Vasumitra"],
+    answer: 1,
+  },
+  {
+    question:
+      "Match the Sangam kingdoms with their capitals:\n\n1. Chera – Vanji\n2. Chola – Uraiyur\n3. Pandya – Madurai\n\nWhich of the pairs given above are correctly matched?",
+    options: [
+      "1 and 2 only",
+      "2 and 3 only",
+      "1 and 3 only",
+      "1, 2 and 3",
+    ],
+    answer: 3,
+  },
+  {
+    question:
+      "The Grand Anicut (Kallanai) on the Kaveri is traditionally attributed to:",
+    options: [
+      "Senguttuvan",
+      "Karikala Chola",
+      "Nedunchezhiyan",
+      "Rajaraja I",
+    ],
+    answer: 1,
+  },
+  {
+    question:
+      "The Tirukkural belongs to which category of Tamil literature?",
+    options: [
+      "Pattuppattu",
+      "Ettuthokai",
+      "Pathinenkilkanakku",
+      "Epics",
+    ],
+    answer: 2,
+  },
+  {
+    question:
+      "Arikamedu, a Roman trading station, is located near:",
+    options: ["Chennai", "Pondicherry", "Madurai", "Kochi"],
+    answer: 1,
+  },
+  {
+    question:
+      "The Great Stupa at Sanchi had its decorated gateways (toranas) added during the rule of:",
+    options: ["Mauryas", "Satavahanas", "Guptas", "Kushanas"],
+    answer: 1,
+  },
+  {
+    question:
+      "Gold coins in India were first issued in large numbers by:",
+    options: ["Mauryas", "Indo-Greeks", "Kushanas", "Satavahanas"],
+    answer: 2,
+  },
+
+  // F. Gupta and Post-Gupta Period
+
+  {
+    question:
+      "The Gupta Era commenced in:",
+    options: ["78 CE", "319–320 CE", "320 BCE", "606 CE"],
+    answer: 1,
+  },
+  {
+    question:
+      "Samudragupta is called the 'Napoleon of India' by:",
+    options: [
+      "R.C. Majumdar",
+      "V.A. Smith",
+      "James Prinsep",
+      "Fa-Hien",
+    ],
+    answer: 1,
+  },
+  {
+    question:
+      "Which Gupta ruler issued silver coins after defeating the Western Kshatrapas (Shakas)?",
+    options: [
+      "Samudragupta",
+      "Chandragupta II",
+      "Kumaragupta I",
+      "Skandagupta",
+    ],
+    answer: 1,
+  },
+  {
+    question:
+      "Consider the following pairs:\n\n1. Nalanda Mahavihara – Kumaragupta I\n2. Bhitari Pillar inscription (fight against the Hunas) – Skandagupta\n\nWhich of the pairs given above are correctly matched?",
+    options: [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither",
+    ],
+    answer: 2,
+  },
+  {
+    question:
+      "In Gupta administration, the head of a Bhukti (province) was called:",
+    options: [
+      "Vishayapati",
+      "Uparika",
+      "Kumaramatya",
+      "Mahadandanayaka",
+    ],
+    answer: 1,
+  },
+  {
+    question:
+      "Which author–work pair is INCORRECT?",
+    options: [
+      "Aryabhata – Aryabhatiya",
+      "Varahamihira – Brihat Samhita",
+      "Amarasimha – Mricchakatika",
+      "Vishakhadatta – Devichandraguptam",
+    ],
+    answer: 2,
+  },
+  {
+    question:
+      "Which pair is correctly matched?",
+    options: [
+      "Deogarh – Dashavatara temple",
+      "Bhitargaon – rock-cut temple",
+      "Ajanta – Karnataka",
+      "Vidisha – Hathigumpha",
+    ],
+    answer: 0,
+  },
+  {
+    question:
+      "Which statement about Harshavardhana is INCORRECT?",
+    options: [
+      "His capital was Kanauj.",
+      "He held a quinquennial assembly at Prayaga.",
+      "He wrote Nagananda and Ratnavali.",
+      "He was defeated by the Pallavas on the Narmada.",
+    ],
+    answer: 3,
+  },
+  {
+    question:
+      "The monolithic rathas of Mahabalipuram were built mainly under:",
+    options: [
+      "Mahendravarman I",
+      "Narasimhavarman I",
+      "Rajasimha",
+      "Nandivarman II",
+    ],
+    answer: 1,
   },
 ];
+
 
 let currentQuestion = 0;
 let score = 0;
